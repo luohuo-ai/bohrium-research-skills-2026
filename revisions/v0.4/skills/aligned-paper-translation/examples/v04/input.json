@@ -1,0 +1,29 @@
+{
+  "kind": "aligned-paper-translation",
+  "source": "Explicitly synthetic development material, not a real study.\n\nMethods: 12 participants were enrolled in the pilot.\n\nResults: 8 participants completed the protocol. The method may improve robustness.\n\nLimitation: the pilot is observational and does not establish causality.",
+  "quotes": [
+    "12 participants were enrolled in the pilot.",
+    "8 participants completed the protocol.",
+    "the pilot is observational and does not establish causality."
+  ],
+  "pairs": [
+    {
+      "id": "p1",
+      "before": "The pilot included 12 participants and may improve robustness.",
+      "after": "该试点包含 12 名参与者，可能改善稳健性。",
+      "reason": "Synthetic language alignment example"
+    }
+  ],
+  "expected_ids": [
+    "p1"
+  ],
+  "glossary": [
+    {
+      "source": "robustness",
+      "targets": [
+        "稳健性",
+        "鲁棒性"
+      ]
+    }
+  ]
+}

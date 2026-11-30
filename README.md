@@ -30,3 +30,7 @@ python -B -m unittest discover -s tests
 ## 改进候选版 v0.3
 
 [源码与可运行合成示例](revisions/v0.3/README.md)。旧版文件保留。补充说明：Skill Creator标准格式检查与Playground打包预检均不等同于正式固定案例验收；当前不宣称RuntimeError已修复。
+
+## Research Skills v0.4
+
+[Ten task-specific improvements and runnable synthetic examples](revisions/v0.4/README.md). New editable artifacts, source matrices, bibliography/RDF/graph tools and PDF/TeX workflows. Local tests do not establish formal score gains; existing version paths are preserved. No traces or real case outputs are published.

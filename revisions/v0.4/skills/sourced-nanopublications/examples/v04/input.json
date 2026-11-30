@@ -1,0 +1,368 @@
+{
+  "kind": "sourced-nanopublications",
+  "source": "Explicitly synthetic development records; not real measurements.\n\nSynthetic record 1 reports a value of 1.0 units under condition C1; no causal interpretation is established.\n\nSynthetic record 2 reports a value of 2.0 units under condition C2; no causal interpretation is established.\n\nSynthetic record 3 reports a value of 3.0 units under condition C3; no causal interpretation is established.\n\nSynthetic record 4 reports a value of 4.0 units under condition C4; no causal interpretation is established.\n\nSynthetic record 5 reports a value of 5.0 units under condition C5; no causal interpretation is established.\n\nSynthetic record 6 reports a value of 6.0 units under condition C6; no causal interpretation is established.\n\nSynthetic record 7 reports a value of 7.0 units under condition C7; no causal interpretation is established.\n\nSynthetic record 8 reports a value of 8.0 units under condition C8; no causal interpretation is established.\n\nSynthetic record 9 reports a value of 9.0 units under condition C9; no causal interpretation is established.\n\nSynthetic record 10 reports a value of 10.0 units under condition C10; no causal interpretation is established.\n\nSynthetic record 11 reports a value of 11.0 units under condition C11; no causal interpretation is established.\n\nSynthetic record 12 reports a value of 12.0 units under condition C12; no causal interpretation is established.\n\nSynthetic record 13 reports a value of 13.0 units under condition C13; no causal interpretation is established.\n\nSynthetic record 14 reports a value of 14.0 units under condition C14; no causal interpretation is established.\n\nSynthetic record 15 reports a value of 15.0 units under condition C15; no causal interpretation is established.\n\nSynthetic record 16 reports a value of 16.0 units under condition C16; no causal interpretation is established.\n\nSynthetic record 17 reports a value of 17.0 units under condition C17; no causal interpretation is established.\n\nSynthetic record 18 reports a value of 18.0 units under condition C18; no causal interpretation is established.\n\nSynthetic record 19 reports a value of 19.0 units under condition C19; no causal interpretation is established.\n\nSynthetic record 20 reports a value of 20.0 units under condition C20; no causal interpretation is established.",
+  "quotes": [
+    "Synthetic record 1 reports a value of 1.0 units under condition C1; no causal interpretation is established.",
+    "Synthetic record 2 reports a value of 2.0 units under condition C2; no causal interpretation is established.",
+    "Synthetic record 3 reports a value of 3.0 units under condition C3; no causal interpretation is established.",
+    "Synthetic record 4 reports a value of 4.0 units under condition C4; no causal interpretation is established.",
+    "Synthetic record 5 reports a value of 5.0 units under condition C5; no causal interpretation is established.",
+    "Synthetic record 6 reports a value of 6.0 units under condition C6; no causal interpretation is established.",
+    "Synthetic record 7 reports a value of 7.0 units under condition C7; no causal interpretation is established.",
+    "Synthetic record 8 reports a value of 8.0 units under condition C8; no causal interpretation is established.",
+    "Synthetic record 9 reports a value of 9.0 units under condition C9; no causal interpretation is established.",
+    "Synthetic record 10 reports a value of 10.0 units under condition C10; no causal interpretation is established.",
+    "Synthetic record 11 reports a value of 11.0 units under condition C11; no causal interpretation is established.",
+    "Synthetic record 12 reports a value of 12.0 units under condition C12; no causal interpretation is established.",
+    "Synthetic record 13 reports a value of 13.0 units under condition C13; no causal interpretation is established.",
+    "Synthetic record 14 reports a value of 14.0 units under condition C14; no causal interpretation is established.",
+    "Synthetic record 15 reports a value of 15.0 units under condition C15; no causal interpretation is established.",
+    "Synthetic record 16 reports a value of 16.0 units under condition C16; no causal interpretation is established.",
+    "Synthetic record 17 reports a value of 17.0 units under condition C17; no causal interpretation is established.",
+    "Synthetic record 18 reports a value of 18.0 units under condition C18; no causal interpretation is established.",
+    "Synthetic record 19 reports a value of 19.0 units under condition C19; no causal interpretation is established.",
+    "Synthetic record 20 reports a value of 20.0 units under condition C20; no causal interpretation is established."
+  ],
+  "assertions": [
+    {
+      "id": "synthetic-a1",
+      "subject": "urn:synthetic:record:1",
+      "predicate": "urn:synthetic:reported-value",
+      "object": {
+        "value": "1.0",
+        "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+      },
+      "evidence": [
+        {
+          "source": "urn:synthetic:source:twenty-records",
+          "quote": "Synthetic record 1 reports a value of 1.0 units under condition C1; no causal interpretation is established.",
+          "locator": "record 1"
+        }
+      ],
+      "conditions": "Synthetic condition C1 only; no causal interpretation"
+    },
+    {
+      "id": "synthetic-a2",
+      "subject": "urn:synthetic:record:2",
+      "predicate": "urn:synthetic:reported-value",
+      "object": {
+        "value": "2.0",
+        "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+      },
+      "evidence": [
+        {
+          "source": "urn:synthetic:source:twenty-records",
+          "quote": "Synthetic record 2 reports a value of 2.0 units under condition C2; no causal interpretation is established.",
+          "locator": "record 2"
+        }
+      ],
+      "conditions": "Synthetic condition C2 only; no causal interpretation"
+    },
+    {
+      "id": "synthetic-a3",
+      "subject": "urn:synthetic:record:3",
+      "predicate": "urn:synthetic:reported-value",
+      "object": {
+        "value": "3.0",
+        "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+      },
+      "evidence": [
+        {
+          "source": "urn:synthetic:source:twenty-records",
+          "quote": "Synthetic record 3 reports a value of 3.0 units under condition C3; no causal interpretation is established.",
+          "locator": "record 3"
+        }
+      ],
+      "conditions": "Synthetic condition C3 only; no causal interpretation"
+    },
+    {
+      "id": "synthetic-a4",
+      "subject": "urn:synthetic:record:4",
+      "predicate": "urn:synthetic:reported-value",
+      "object": {
+        "value": "4.0",
+        "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+      },
+      "evidence": [
+        {
+          "source": "urn:synthetic:source:twenty-records",
+          "quote": "Synthetic record 4 reports a value of 4.0 units under condition C4; no causal interpretation is established.",
+          "locator": "record 4"
+        }
+      ],
+      "conditions": "Synthetic condition C4 only; no causal interpretation"
+    },
+    {
+      "id": "synthetic-a5",
+      "subject": "urn:synthetic:record:5",
+      "predicate": "urn:synthetic:reported-value",
+      "object": {
+        "value": "5.0",
+        "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+      },
+      "evidence": [
+        {
+          "source": "urn:synthetic:source:twenty-records",
+          "quote": "Synthetic record 5 reports a value of 5.0 units under condition C5; no causal interpretation is established.",
+          "locator": "record 5"
+        }
+      ],
+      "conditions": "Synthetic condition C5 only; no causal interpretation"
+    },
+    {
+      "id": "synthetic-a6",
+      "subject": "urn:synthetic:record:6",
+      "predicate": "urn:synthetic:reported-value",
+      "object": {
+        "value": "6.0",
+        "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+      },
+      "evidence": [
+        {
+          "source": "urn:synthetic:source:twenty-records",
+          "quote": "Synthetic record 6 reports a value of 6.0 units under condition C6; no causal interpretation is established.",
+          "locator": "record 6"
+        }
+      ],
+      "conditions": "Synthetic condition C6 only; no causal interpretation"
+    },
+    {
+      "id": "synthetic-a7",
+      "subject": "urn:synthetic:record:7",
+      "predicate": "urn:synthetic:reported-value",
+      "object": {
+        "value": "7.0",
+        "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+      },
+      "evidence": [
+        {
+          "source": "urn:synthetic:source:twenty-records",
+          "quote": "Synthetic record 7 reports a value of 7.0 units under condition C7; no causal interpretation is established.",
+          "locator": "record 7"
+        }
+      ],
+      "conditions": "Synthetic condition C7 only; no causal interpretation"
+    },
+    {
+      "id": "synthetic-a8",
+      "subject": "urn:synthetic:record:8",
+      "predicate": "urn:synthetic:reported-value",
+      "object": {
+        "value": "8.0",
+        "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+      },
+      "evidence": [
+        {
+          "source": "urn:synthetic:source:twenty-records",
+          "quote": "Synthetic record 8 reports a value of 8.0 units under condition C8; no causal interpretation is established.",
+          "locator": "record 8"
+        }
+      ],
+      "conditions": "Synthetic condition C8 only; no causal interpretation"
+    },
+    {
+      "id": "synthetic-a9",
+      "subject": "urn:synthetic:record:9",
+      "predicate": "urn:synthetic:reported-value",
+      "object": {
+        "value": "9.0",
+        "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+      },
+      "evidence": [
+        {
+          "source": "urn:synthetic:source:twenty-records",
+          "quote": "Synthetic record 9 reports a value of 9.0 units under condition C9; no causal interpretation is established.",
+          "locator": "record 9"
+        }
+      ],
+      "conditions": "Synthetic condition C9 only; no causal interpretation"
+    },
+    {
+      "id": "synthetic-a10",
+      "subject": "urn:synthetic:record:10",
+      "predicate": "urn:synthetic:reported-value",
+      "object": {
+        "value": "10.0",
+        "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+      },
+      "evidence": [
+        {
+          "source": "urn:synthetic:source:twenty-records",
+          "quote": "Synthetic record 10 reports a value of 10.0 units under condition C10; no causal interpretation is established.",
+          "locator": "record 10"
+        }
+      ],
+      "conditions": "Synthetic condition C10 only; no causal interpretation"
+    },
+    {
+      "id": "synthetic-a11",
+      "subject": "urn:synthetic:record:11",
+      "predicate": "urn:synthetic:reported-value",
+      "object": {
+        "value": "11.0",
+        "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+      },
+      "evidence": [
+        {
+          "source": "urn:synthetic:source:twenty-records",
+          "quote": "Synthetic record 11 reports a value of 11.0 units under condition C11; no causal interpretation is established.",
+          "locator": "record 11"
+        }
+      ],
+      "conditions": "Synthetic condition C11 only; no causal interpretation"
+    },
+    {
+      "id": "synthetic-a12",
+      "subject": "urn:synthetic:record:12",
+      "predicate": "urn:synthetic:reported-value",
+      "object": {
+        "value": "12.0",
+        "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+      },
+      "evidence": [
+        {
+          "source": "urn:synthetic:source:twenty-records",
+          "quote": "Synthetic record 12 reports a value of 12.0 units under condition C12; no causal interpretation is established.",
+          "locator": "record 12"
+        }
+      ],
+      "conditions": "Synthetic condition C12 only; no causal interpretation"
+    },
+    {
+      "id": "synthetic-a13",
+      "subject": "urn:synthetic:record:13",
+      "predicate": "urn:synthetic:reported-value",
+      "object": {
+        "value": "13.0",
+        "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+      },
+      "evidence": [
+        {
+          "source": "urn:synthetic:source:twenty-records",
+          "quote": "Synthetic record 13 reports a value of 13.0 units under condition C13; no causal interpretation is established.",
+          "locator": "record 13"
+        }
+      ],
+      "conditions": "Synthetic condition C13 only; no causal interpretation"
+    },
+    {
+      "id": "synthetic-a14",
+      "subject": "urn:synthetic:record:14",
+      "predicate": "urn:synthetic:reported-value",
+      "object": {
+        "value": "14.0",
+        "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+      },
+      "evidence": [
+        {
+          "source": "urn:synthetic:source:twenty-records",
+          "quote": "Synthetic record 14 reports a value of 14.0 units under condition C14; no causal interpretation is established.",
+          "locator": "record 14"
+        }
+      ],
+      "conditions": "Synthetic condition C14 only; no causal interpretation"
+    },
+    {
+      "id": "synthetic-a15",
+      "subject": "urn:synthetic:record:15",
+      "predicate": "urn:synthetic:reported-value",
+      "object": {
+        "value": "15.0",
+        "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+      },
+      "evidence": [
+        {
+          "source": "urn:synthetic:source:twenty-records",
+          "quote": "Synthetic record 15 reports a value of 15.0 units under condition C15; no causal interpretation is established.",
+          "locator": "record 15"
+        }
+      ],
+      "conditions": "Synthetic condition C15 only; no causal interpretation"
+    },
+    {
+      "id": "synthetic-a16",
+      "subject": "urn:synthetic:record:16",
+      "predicate": "urn:synthetic:reported-value",
+      "object": {
+        "value": "16.0",
+        "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+      },
+      "evidence": [
+        {
+          "source": "urn:synthetic:source:twenty-records",
+          "quote": "Synthetic record 16 reports a value of 16.0 units under condition C16; no causal interpretation is established.",
+          "locator": "record 16"
+        }
+      ],
+      "conditions": "Synthetic condition C16 only; no causal interpretation"
+    },
+    {
+      "id": "synthetic-a17",
+      "subject": "urn:synthetic:record:17",
+      "predicate": "urn:synthetic:reported-value",
+      "object": {
+        "value": "17.0",
+        "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+      },
+      "evidence": [
+        {
+          "source": "urn:synthetic:source:twenty-records",
+          "quote": "Synthetic record 17 reports a value of 17.0 units under condition C17; no causal interpretation is established.",
+          "locator": "record 17"
+        }
+      ],
+      "conditions": "Synthetic condition C17 only; no causal interpretation"
+    },
+    {
+      "id": "synthetic-a18",
+      "subject": "urn:synthetic:record:18",
+      "predicate": "urn:synthetic:reported-value",
+      "object": {
+        "value": "18.0",
+        "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+      },
+      "evidence": [
+        {
+          "source": "urn:synthetic:source:twenty-records",
+          "quote": "Synthetic record 18 reports a value of 18.0 units under condition C18; no causal interpretation is established.",
+          "locator": "record 18"
+        }
+      ],
+      "conditions": "Synthetic condition C18 only; no causal interpretation"
+    },
+    {
+      "id": "synthetic-a19",
+      "subject": "urn:synthetic:record:19",
+      "predicate": "urn:synthetic:reported-value",
+      "object": {
+        "value": "19.0",
+        "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+      },
+      "evidence": [
+        {
+          "source": "urn:synthetic:source:twenty-records",
+          "quote": "Synthetic record 19 reports a value of 19.0 units under condition C19; no causal interpretation is established.",
+          "locator": "record 19"
+        }
+      ],
+      "conditions": "Synthetic condition C19 only; no causal interpretation"
+    },
+    {
+      "id": "synthetic-a20",
+      "subject": "urn:synthetic:record:20",
+      "predicate": "urn:synthetic:reported-value",
+      "object": {
+        "value": "20.0",
+        "datatype": "http://www.w3.org/2001/XMLSchema#decimal"
+      },
+      "evidence": [
+        {
+          "source": "urn:synthetic:source:twenty-records",
+          "quote": "Synthetic record 20 reports a value of 20.0 units under condition C20; no causal interpretation is established.",
+          "locator": "record 20"
+        }
+      ],
+      "conditions": "Synthetic condition C20 only; no causal interpretation"
+    }
+  ]
+}

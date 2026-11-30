@@ -1,0 +1,10 @@
+{
+  "kind": "verified-latex-repair",
+  "source": "Explicitly synthetic development material, not a real study.\n\nMethods: 12 participants were enrolled in the pilot.\n\nResults: 8 participants completed the protocol. The method may improve robustness.\n\nLimitation: the pilot is observational and does not establish causality.",
+  "quotes": [
+    "12 participants were enrolled in the pilot.",
+    "8 participants completed the protocol.",
+    "the pilot is observational and does not establish causality."
+  ],
+  "tex": "\\documentclass{article}\n\\begin{document}\nSynthetic equation \\ref{eq:missing}.\n\\begin{equation}a=b\\label{eq:known}\\end{equation}\n\\begin{thebibliography}{9}\\bibitem{a} Synthetic source.\\end{thebibliography}\n\\end{document}\n"
+}

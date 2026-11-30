@@ -1,0 +1,51 @@
+{
+  "kind": "provenance-literature-graph",
+  "source": "Explicitly synthetic development material, not a real study.\n\nMethods: 12 participants were enrolled in the pilot.\n\nResults: 8 participants completed the protocol. The method may improve robustness.\n\nLimitation: the pilot is observational and does not establish causality.",
+  "quotes": [
+    "12 participants were enrolled in the pilot.",
+    "8 participants completed the protocol.",
+    "the pilot is observational and does not establish causality."
+  ],
+  "graph": {
+    "nodes": [
+      {
+        "id": "A",
+        "label": "Synthetic method"
+      },
+      {
+        "id": "B",
+        "label": "Synthetic setting"
+      }
+    ],
+    "edges": [
+      {
+        "id": "ab",
+        "source": "A",
+        "target": "B",
+        "relation": "uses",
+        "evidence": [
+          "e1"
+        ]
+      }
+    ]
+  },
+  "addition": {
+    "nodes": [
+      {
+        "id": "C",
+        "label": "Synthetic outcome"
+      }
+    ],
+    "edges": [
+      {
+        "id": "bc",
+        "source": "B",
+        "target": "C",
+        "relation": "reports",
+        "evidence": [
+          "e2"
+        ]
+      }
+    ]
+  }
+}
