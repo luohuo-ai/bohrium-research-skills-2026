@@ -1,0 +1,21 @@
+{
+  "kind": "academic-polish",
+  "source": "Explicitly synthetic development material, not a real study.\n\nMethods: 12 participants were enrolled in the pilot.\n\nResults: 8 participants completed the protocol. The method may improve robustness.\n\nLimitation: the pilot is observational and does not establish causality.",
+  "quotes": [
+    "12 participants were enrolled in the pilot.",
+    "8 participants completed the protocol.",
+    "the pilot is observational and does not establish causality."
+  ],
+  "pairs": [
+    {
+      "id": "p1",
+      "before": "The results suggests 12 participants.",
+      "after": "The results suggest 12 participants.",
+      "reason": "Subject-verb agreement",
+      "type": "grammar"
+    }
+  ],
+  "expected_ids": [
+    "p1"
+  ]
+}

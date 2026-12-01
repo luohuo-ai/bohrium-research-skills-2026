@@ -34,3 +34,7 @@ python -B -m unittest discover -s tests
 ## Research Skills v0.4
 
 [Ten task-specific improvements and runnable synthetic examples](revisions/v0.4/README.md). New editable artifacts, source matrices, bibliography/RDF/graph tools and PDF/TeX workflows. Local tests do not establish formal score gains; existing version paths are preserved. No traces or real case outputs are published.
+
+## Research Skills v0.5
+
+[Task-focused ten-topic workflows and tested PDF/TeX reliability fixes](revisions/v0.5/README.md). 88 local tests and ten synthetic examples passed; independent review findings were fixed and rechecked. Actual official score gains remain unconfirmed. Prior versions are preserved. No credentials, actual case outputs or conversation traces are published.

@@ -1,0 +1,9 @@
+# 文献文档解析 task workflow
+
+1. Read the actual PDF and case questions/scope. Inspect a representative page and the requested difficult regions. Check text layer, columns, scans, symbols and tables. Prefer the actual case-provided parser when it already works; do not install a parallel system or render every page before extracting content.
+2. Optional geometry helper: python3 /skills/weekly-skill/scripts/pdf_tools.py --input ACTUAL.pdf --out /app/work/layout.json. It tries pdfplumber then PyMuPDF. Raw segments/page bboxes are retained. Use --pages 1,3 --render only to inspect those actual pages; this is partial inspection, not full extraction. Use --characters for real glyph size/font/bbox when symbols or superscripts are at risk. Do not dump all character data into model context.
+3. Reconstruct the requested reading order and structure from actual material: title/authors/abstract, heading hierarchy, paragraphs, captions, table rows/cells, equation numbers and references as relevant. Check column order and spanning blocks visually. Keep full raw text; confirm margin candidates before excluding them. Tables/merged headers and symbol fidelity need source inspection, not heuristic certification.
+4. On pages needing OCR use the actual installed OCR and language pack; optional --ocr --ocr-language eng invokes real tesseract, changing the language for the source. A native footer does not mean the scanned body was extracted. Preserve unreadable spans and exact affected pages.
+5. Save usable structured JSON/Markdown and answer each requested question with page/block/table anchors. Check all requested pages/elements are covered and numbers/units match. Include true previews only where useful or required. Do not deliver layout diagnostics as if they were the requested parsed document.
+
+The actual case and output contract control the deliverables. Optional helper schemas: [tools](tools.md).
