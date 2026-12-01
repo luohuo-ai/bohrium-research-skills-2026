@@ -38,3 +38,7 @@ python -B -m unittest discover -s tests
 ## Research Skills v0.5
 
 [Task-focused ten-topic workflows and tested PDF/TeX reliability fixes](revisions/v0.5/README.md). 88 local tests and ten synthetic examples passed; independent review findings were fixed and rechecked. Actual official score gains remain unconfirmed. Prior versions are preserved. No credentials, actual case outputs or conversation traces are published.
+
+## Research Skills v0.6
+
+[Ten-topic deliverable, evidence and runtime checks](revisions/v0.6/README.md). 115 local tests and ten synthetic examples passed; independent review findings were fixed and rechecked. Actual official score gains remain unconfirmed. Prior versions are preserved. No credentials, actual case outputs or conversation traces are published.

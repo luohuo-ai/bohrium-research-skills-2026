@@ -1,0 +1,43 @@
+{
+  "kind": "evidence-notes",
+  "source": "Explicitly synthetic development material, not a real study.\n\nMethods: 12 participants were enrolled in the pilot.\n\nResults: 8 participants completed the protocol. The method may improve robustness.\n\nLimitation: the pilot is observational and does not establish causality.",
+  "quotes": [
+    "12 participants were enrolled in the pilot.",
+    "8 participants completed the protocol.",
+    "the pilot is observational and does not establish causality."
+  ],
+  "required_fields": [
+    "methods",
+    "results",
+    "limitations"
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "field": "methods",
+      "claim": "12 participants were enrolled in the pilot.",
+      "evidence_ids": [
+        "e1"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "n2",
+      "field": "results",
+      "claim": "8 participants completed the protocol.",
+      "evidence_ids": [
+        "e2"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "n3",
+      "field": "limitations",
+      "claim": "the pilot is observational and does not establish causality.",
+      "evidence_ids": [
+        "e3"
+      ],
+      "status": "supported"
+    }
+  ]
+}

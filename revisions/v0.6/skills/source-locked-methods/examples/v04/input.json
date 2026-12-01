@@ -1,0 +1,17 @@
+{
+  "kind": "source-locked-methods",
+  "source": "Explicitly synthetic development material, not a real study.\n\nMethods: 12 participants were enrolled in the pilot.\n\nResults: 8 participants completed the protocol. The method may improve robustness.\n\nLimitation: the pilot is observational and does not establish causality.",
+  "quotes": [
+    "12 participants were enrolled in the pilot.",
+    "8 participants completed the protocol.",
+    "the pilot is observational and does not establish causality."
+  ],
+  "configuration": {
+    "seed": 7,
+    "training": {
+      "lr": 0.001,
+      "epochs": 5
+    }
+  },
+  "log": "seed=11\nanalysed=8\n"
+}

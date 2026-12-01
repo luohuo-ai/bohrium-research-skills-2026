@@ -1,0 +1,27 @@
+{
+  "kind": "evidence-first-introduction",
+  "source": "Explicitly synthetic development material, not a real study.\n\nMethods: 12 participants were enrolled in the pilot.\n\nResults: 8 participants completed the protocol. The method may improve robustness.\n\nLimitation: the pilot is observational and does not establish causality.",
+  "quotes": [
+    "12 participants were enrolled in the pilot.",
+    "8 participants completed the protocol.",
+    "the pilot is observational and does not establish causality."
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "background",
+      "text": "The supplied synthetic pilot enrolled 12 participants.",
+      "evidence_ids": [
+        "e1"
+      ]
+    },
+    {
+      "id": "c2",
+      "kind": "gap",
+      "text": "The observational design leaves causal effects unresolved.",
+      "evidence_ids": [
+        "e3"
+      ]
+    }
+  ]
+}
