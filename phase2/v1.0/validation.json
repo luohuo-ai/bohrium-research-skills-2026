@@ -1,0 +1,85 @@
+{
+  "version": "phase2-v1.0",
+  "checked_at": "2026-12-14T11:25:14+08:00",
+  "behavior_regression_tests": {
+    "passed": 40,
+    "failed": 0,
+    "skipped": 0
+  },
+  "synthetic_topic_examples": {
+    "completed": 10,
+    "topics": [
+      "research-data-cleaning",
+      "statistical-evidence",
+      "scientific-data-visualization",
+      "reproducible-analysis-agent",
+      "consistent-figure-series",
+      "bilingual-figure-repair",
+      "measured-artwork-export",
+      "paper-evidence-slides",
+      "editable-academic-slides",
+      "template-preserving-slides"
+    ]
+  },
+  "actual_export_variants": [
+    {
+      "case": "tiff_rgb",
+      "executed": true,
+      "all_pass": true
+    },
+    {
+      "case": "tiff_cmyk",
+      "executed": true,
+      "all_pass": true
+    },
+    {
+      "case": "pdf_rgb",
+      "executed": true,
+      "all_pass": true
+    },
+    {
+      "case": "pdf_cmyk",
+      "executed": true,
+      "all_pass": true
+    },
+    {
+      "case": "pdf_gray",
+      "executed": true,
+      "all_pass": true
+    },
+    {
+      "case": "pdf_linewidth",
+      "executed": true,
+      "all_pass": true
+    },
+    {
+      "case": "eps_rgb",
+      "executed": true,
+      "all_pass": true
+    },
+    {
+      "case": "eps_cmyk",
+      "executed": true,
+      "all_pass": true
+    },
+    {
+      "case": "labels_transform_and_real_render",
+      "executed": true
+    },
+    {
+      "case": "ppt_actual_powerpoint_render",
+      "executed": true
+    }
+  ],
+  "office_renderer": "Installed Microsoft PowerPoint COM 12.0; actual PPTX-to-PDF and PDF-to-PNG",
+  "postscript_renderer": "Ghostscript 10.02.1 through WSL Ubuntu-24.04; actual EPS/color conversions",
+  "independent_forward_testing": "Three independent passes on synthetic data, scientific figures and editable presentations. Reported important findings were repaired and covered by regression/actual-output checks.",
+  "limits": [
+    "This is local synthetic verification, not an official score or measured gain against the platform baseline.",
+    "The phase-2 official image-model service was not invoked locally. SVG/style/label helpers and actual renders were verified; actual model quality is evaluated by the platform.",
+    "Original case schemas, scientific meaning and visual appearance still require task-specific judgment. Helpers do not certify all scientific conclusions or every Office version.",
+    "EPS cannot preserve native alpha; transparent artwork is composited on the declared background for opaque EPS. Unsupported/unknown checks are never silently marked successful."
+  ],
+  "official_evaluation": "not_submitted_at_validation_freeze",
+  "public_content": "Reusable source and synthetic interfaces only. No native chat logs, credentials, private context, binary runtime outputs or formal-case answers."
+}

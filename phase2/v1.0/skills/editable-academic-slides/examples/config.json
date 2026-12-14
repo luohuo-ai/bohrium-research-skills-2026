@@ -1,0 +1,9 @@
+[
+  {
+    "slide": 1,
+    "shape_id": 2,
+    "action": "replace_text",
+    "expected_before": "Synthetic old heading",
+    "text": "Synthetic revised heading"
+  }
+]

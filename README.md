@@ -42,3 +42,7 @@ python -B -m unittest discover -s tests
 ## Research Skills v0.6
 
 [Ten-topic deliverable, evidence and runtime checks](revisions/v0.6/README.md). 115 local tests and ten synthetic examples passed; independent review findings were fixed and rechecked. Actual official score gains remain unconfirmed. Prior versions are preserved. No credentials, actual case outputs or conversation traces are published.
+
+## BUCT phase 2 v1.0
+
+[Ten data-analysis, figure and editable-slide Skills](phase2/v1.0/README.md). Forty deterministic behavior/regression tests, ten synthetic topic examples, eight real TIFF/PDF/EPS export variants and actual PowerPoint rendering were checked. Official scores and image-model quality remain subject to platform evaluation. Published material is reusable source and synthetic interfaces only; no credentials, conversation traces or formal-case answers.

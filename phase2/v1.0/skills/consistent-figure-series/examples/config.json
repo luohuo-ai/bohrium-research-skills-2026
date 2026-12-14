@@ -1,0 +1,13 @@
+{
+  "objects": {
+    "object-a": {
+      "fill": "#D6E4F0",
+      "stroke": "#274C77",
+      "stroke-width": 2
+    },
+    "object-a-label": {
+      "font-family": "DejaVu Sans",
+      "font-size": 16
+    }
+  }
+}

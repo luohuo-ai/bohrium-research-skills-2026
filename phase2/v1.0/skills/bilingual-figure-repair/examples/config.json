@@ -1,0 +1,19 @@
+{
+  "language": "en",
+  "font_family": "DejaVu Sans",
+  "max_font_size": 18,
+  "min_font_size": 12,
+  "labels": [
+    {
+      "id": "label-a",
+      "en": "Concentration (mg/L)",
+      "zh": "浓度（mg/L）",
+      "box": [
+        20,
+        20,
+        240,
+        50
+      ]
+    }
+  ]
+}

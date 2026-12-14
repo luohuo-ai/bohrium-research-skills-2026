@@ -1,0 +1,11 @@
+{
+  "file_name": "figure.tiff",
+  "format": "TIFF",
+  "width_mm": 160,
+  "height_mm": 100,
+  "dpi": 300,
+  "color_mode": "RGB",
+  "compression": "lzw",
+  "font_family": "DejaVu Sans",
+  "max_file_size_mb": 20
+}
