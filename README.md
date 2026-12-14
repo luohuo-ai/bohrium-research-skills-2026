@@ -46,3 +46,7 @@ python -B -m unittest discover -s tests
 ## BUCT phase 2 v1.0
 
 [Ten data-analysis, figure and editable-slide Skills](phase2/v1.0/README.md). Forty deterministic behavior/regression tests, ten synthetic topic examples, eight real TIFF/PDF/EPS export variants and actual PowerPoint rendering were checked. Official scores and image-model quality remain subject to platform evaluation. Published material is reusable source and synthetic interfaces only; no credentials, conversation traces or formal-case answers.
+
+## BUCT phase 2 v1.1
+
+[Seven-topic refinements](phase2/v1.1/README.md): actual analysis/report evidence, upstream-dependent checkpoints, formatting-preserving slide edits, actual template placeholder binding, source quotation and rendered-region audits. Fifty-nine deterministic tests and seven synthetic complete workflows passed. New formal score gains are unconfirmed. Previous releases and the other three topics are preserved. No private traces, credentials or formal-case answers are published.

@@ -1,0 +1,43 @@
+{
+  "version": "phase2-v1.1",
+  "checked_at": "2026-12-14T21:50:13+08:00",
+  "selected_topics": 7,
+  "baseline_final_scores": {
+    "research-data-cleaning": 64.6667,
+    "statistical-evidence": 66.6667,
+    "scientific-data-visualization": 66.6667,
+    "reproducible-analysis-agent": 67.6667,
+    "paper-evidence-slides": 69.3333,
+    "editable-academic-slides": 65,
+    "template-preserving-slides": 61.6667
+  },
+  "regression_tests": {
+    "passed": 59,
+    "failed": 0,
+    "skipped": 0
+  },
+  "complete_synthetic_examples": 7,
+  "actual_presentation_export": "Installed Microsoft PowerPoint COM12.0; genuine PPTX->PDF->PNG, source evidence and PDF text-region audits on all three example decks passed.",
+  "independent_testing": "Separate data and PPT forward-testing passes on synthetic inputs. Reproduced important defects repaired and covered by RED-to-GREEN regression and actual-output checks.",
+  "demonstrated_repairs": [
+    "Stale output cannot satisfy a new pipeline execution",
+    "Changed upstream evidence invalidates dependent cache",
+    "Run-preserving edits retain unchanged scientific subscripts/styles",
+    "Actual template placeholder IDs and distinct two-column bindings are honored",
+    "All relevant font/color overrides are removed when inheriting the actual theme",
+    "Repeated paragraphs cannot reuse the same extracted text occurrence",
+    "Visible native chart labels are audited; figures/charts remain subject to explicit visual review",
+    "Statistics failure returns nonzero while retaining honest partial files",
+    "Failed chart reruns replace the old successful run manifest",
+    "Per-test group/pair row exclusions and unique Holm-family test IDs are recorded",
+    "Requested confidence levels are used and recorded",
+    "Explicit per-row unit conversions, histograms and ISO datetime plots execute"
+  ],
+  "limits": [
+    "These are synthetic local behavioral results, not formal model-case score gains. The exact grading deductions are not exposed by the available score summaries.",
+    "Scientific interpretation, study design and visual quality still require checking actual case sources. A textual match is not scientific entailment.",
+    "No hidden grading data or formal-case precomputed answers are included; private conversation traces are not published.",
+    "The other three phase-2 topics are outside this seven-topic resubmission."
+  ],
+  "official_evaluation": "not_submitted_at_source_freeze"
+}

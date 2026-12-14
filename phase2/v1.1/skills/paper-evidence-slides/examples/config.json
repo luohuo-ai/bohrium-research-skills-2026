@@ -1,0 +1,21 @@
+{
+  "template": "/input/actual-template.pptx",
+  "max_slides": 8,
+  "slides": [
+    {
+      "layout": 1,
+      "title": "A source-supported research claim",
+      "bullets": [
+        "A concise factual point from the actual source"
+      ],
+      "notes": "Explain the evidence and qualify its scope; transition to the next question.",
+      "sources": [
+        {
+          "file": "/input/paper.pdf",
+          "page": 3,
+          "locator": "Figure 2 and caption"
+        }
+      ]
+    }
+  ]
+}

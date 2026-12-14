@@ -1,0 +1,29 @@
+{
+  "required_columns": [
+    "sample",
+    "value"
+  ],
+  "columns": {
+    "sample": {
+      "type": "text",
+      "strip": true
+    },
+    "value": {
+      "type": "number",
+      "missing_tokens": [
+        "",
+        "-999"
+      ],
+      "source_unit": "mg/L",
+      "factor": "1",
+      "min": "0",
+      "invalid_action": "flag"
+    }
+  },
+  "deduplicate": {
+    "keys": [
+      "sample"
+    ],
+    "action": "flag"
+  }
+}
