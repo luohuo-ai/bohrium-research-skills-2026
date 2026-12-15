@@ -1,0 +1,19 @@
+{
+  "charts": [
+    {
+      "name": "reported-intervals",
+      "kind": "summary_errorbar",
+      "x": "condition",
+      "y": "estimate",
+      "lower": "lower",
+      "upper": "upper",
+      "interval_definition": "reported 95% confidence interval",
+      "ylabel": "Response (actual source unit)",
+      "formats": [
+        "svg",
+        "pdf",
+        "png"
+      ]
+    }
+  ]
+}

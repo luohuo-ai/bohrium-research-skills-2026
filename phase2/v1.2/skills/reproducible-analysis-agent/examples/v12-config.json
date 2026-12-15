@@ -1,0 +1,31 @@
+{
+  "stages": [
+    {
+      "id": "clean",
+      "command": [
+        "$PYTHON",
+        "/skills/weekly-skill/scripts/research_delivery.py",
+        "clean",
+        "--input",
+        "ACTUAL.csv",
+        "--config",
+        "rules.json",
+        "--out",
+        "clean"
+      ],
+      "inputs": [
+        "ACTUAL.csv",
+        "rules.json"
+      ],
+      "code_files": [
+        "/skills/weekly-skill/scripts/data_tools.py",
+        "/skills/weekly-skill/scripts/runtime_tools.py"
+      ],
+      "outputs": [
+        "clean/cleaned.csv",
+        "clean/quality.json"
+      ],
+      "timeout_seconds": 120
+    }
+  ]
+}

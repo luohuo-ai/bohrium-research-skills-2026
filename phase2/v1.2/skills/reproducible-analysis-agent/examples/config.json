@@ -1,0 +1,20 @@
+{
+  "stages": [
+    {
+      "id": "analyze",
+      "command": [
+        "$PYTHON",
+        "/app/work/analysis.py"
+      ],
+      "inputs": [
+        "/app/work/analysis.py",
+        "/input/data.csv"
+      ],
+      "outputs": [
+        "/app/output/statistics.json"
+      ],
+      "depends_on": [],
+      "timeout_seconds": 120
+    }
+  ]
+}

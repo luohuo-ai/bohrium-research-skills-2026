@@ -1,0 +1,16 @@
+{
+  "by_file": {
+    "example-a.svg": {
+      "stage-a": {
+        "fill": "#D6E4F0",
+        "stroke": "#274C77"
+      }
+    },
+    "example-b.svg": {
+      "other-id-for-confirmed-stage-a": {
+        "fill": "#D6E4F0",
+        "stroke": "#274C77"
+      }
+    }
+  }
+}

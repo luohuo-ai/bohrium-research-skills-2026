@@ -1,0 +1,17 @@
+{
+  "kind": "group_mean",
+  "x": "condition",
+  "y": "response",
+  "error": "ci95",
+  "xlabel": "Condition",
+  "ylabel": "Response (explicit unit)",
+  "width_mm": 160,
+  "height_mm": 100,
+  "dpi": 300,
+  "formats": [
+    "svg",
+    "pdf",
+    "png"
+  ],
+  "name": "comparison"
+}

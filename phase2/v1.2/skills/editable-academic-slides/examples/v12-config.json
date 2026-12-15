@@ -1,0 +1,33 @@
+[
+  {
+    "slide": 1,
+    "shape_id": 12,
+    "action": "table_cells",
+    "cells": [
+      {
+        "row": 1,
+        "column": 1,
+        "expected_before": "old actual value",
+        "text": "source-verified new value"
+      }
+    ]
+  },
+  {
+    "slide": 2,
+    "shape_id": 9,
+    "action": "chart_data",
+    "categories": [
+      "A",
+      "B"
+    ],
+    "series": [
+      {
+        "name": "Measured response",
+        "values": [
+          2,
+          5
+        ]
+      }
+    ]
+  }
+]

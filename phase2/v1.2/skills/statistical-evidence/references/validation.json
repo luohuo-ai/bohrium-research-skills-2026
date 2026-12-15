@@ -1,0 +1,28 @@
+{
+  "version": "phase2-v1.2",
+  "checked_at": "2026-12-15T13:21:51+08:00",
+  "topics": 10,
+  "behavior_tests_passed": 77,
+  "complete_synthetic_workflows": 10,
+  "real_office_renderer": "Installed Microsoft PowerPoint COM 12.0; actual PPTX/PDF/PNG and text-region checks",
+  "actual_artwork_checks": "TIFF RGB/LZW, PDF CMYK/vector/embedded fonts and EPS Ghostscript interpretation; actual generated files reopened.",
+  "image_model_service_locally_tested": false,
+  "limitations": [
+    "No formal-case precomputed answers or hidden evaluation inputs used.",
+    "Local helper results do not prove official score gains or causal grading deductions.",
+    "Image generation/editing service calls remain actual runtime responsibilities; local SVG helper examples do not simulate those calls.",
+    "Scientific entailment and final graphical quality require source and preview review."
+  ],
+  "baseline_scores": {
+    "research-data-cleaning": 68.6667,
+    "statistical-evidence": 69,
+    "scientific-data-visualization": 68.3333,
+    "reproducible-analysis-agent": 68,
+    "consistent-figure-series": 74.5,
+    "bilingual-figure-repair": 97,
+    "measured-artwork-export": 0,
+    "paper-evidence-slides": 71,
+    "editable-academic-slides": 69,
+    "template-preserving-slides": 61.3333
+  }
+}

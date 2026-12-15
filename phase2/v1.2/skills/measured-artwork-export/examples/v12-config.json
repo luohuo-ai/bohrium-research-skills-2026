@@ -1,0 +1,14 @@
+{
+  "file_name": "example.tiff",
+  "format": "TIFF",
+  "dimensions": {
+    "width": 12,
+    "height": 8,
+    "unit": "cm"
+  },
+  "resolution_dpi": 300,
+  "color_space": "RGB",
+  "compression": "LZW",
+  "font_family": "DejaVu Sans",
+  "max_file_size_mb": 20
+}

@@ -1,0 +1,16 @@
+{
+  "apply_template_rules": true,
+  "inherit_theme": true,
+  "preserve_template_furniture": true,
+  "include_template_date": false,
+  "slide_layouts": {
+    "1": 0,
+    "2": 1
+  },
+  "placeholder_map": {
+    "2": {
+      "1": 42,
+      "2": 43
+    }
+  }
+}

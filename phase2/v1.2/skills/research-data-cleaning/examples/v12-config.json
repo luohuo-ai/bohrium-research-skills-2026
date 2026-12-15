@@ -1,0 +1,28 @@
+{
+  "required_columns": [
+    "id",
+    "value",
+    "unit"
+  ],
+  "columns": {
+    "value": {
+      "type": "number",
+      "unit_column": "unit",
+      "target_unit": "mg/L",
+      "unit_conversions": {
+        "ug/L": {
+          "factor": ".001"
+        },
+        "mg/L": {
+          "factor": "1"
+        }
+      }
+    }
+  },
+  "deduplicate": {
+    "keys": [
+      "id"
+    ],
+    "action": "flag"
+  }
+}

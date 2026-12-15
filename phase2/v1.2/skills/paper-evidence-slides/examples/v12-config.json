@@ -1,0 +1,27 @@
+{
+  "template": "ACTUAL_TEMPLATE.pptx",
+  "exact_slides": 1,
+  "duration_seconds": 60,
+  "required_roles": [
+    "results"
+  ],
+  "slides": [
+    {
+      "layout": 1,
+      "role": "results",
+      "duration_seconds": 45,
+      "title": "A claim checked against the actual source",
+      "bullets": [
+        "Use actual source numbers and units"
+      ],
+      "notes": "Explain actual evidence, interpretation limits and transition.",
+      "sources": [
+        {
+          "file": "ACTUAL_SOURCE.md",
+          "line": 1,
+          "quote": "Copy the exact supporting source passage."
+        }
+      ]
+    }
+  ]
+}

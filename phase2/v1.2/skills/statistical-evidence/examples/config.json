@@ -1,0 +1,18 @@
+{
+  "data_level": "individual_observations",
+  "numeric_columns": [
+    "response"
+  ],
+  "inference": [
+    {
+      "kind": "group_compare",
+      "value": "response",
+      "group": "condition",
+      "groups": [
+        "A",
+        "B"
+      ],
+      "method": "welch"
+    }
+  ]
+}

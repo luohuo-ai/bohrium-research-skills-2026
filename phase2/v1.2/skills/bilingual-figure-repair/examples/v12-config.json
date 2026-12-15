@@ -1,0 +1,18 @@
+{
+  "language": "en",
+  "font_family": "DejaVu Sans",
+  "min_font_size": 12,
+  "max_font_size": 18,
+  "labels": [
+    {
+      "id": "confirmed-label-id",
+      "en": "Response (mg/L)",
+      "box": [
+        20,
+        20,
+        200,
+        40
+      ]
+    }
+  ]
+}

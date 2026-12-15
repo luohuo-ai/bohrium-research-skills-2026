@@ -1,0 +1,25 @@
+{
+  "data_level": "individual_observations",
+  "observational_unit": "example independent sample",
+  "numeric_columns": [
+    "response"
+  ],
+  "units": {
+    "response": "mg/L"
+  },
+  "inference": [
+    {
+      "id": "A-minus-B",
+      "kind": "group_compare",
+      "value": "response",
+      "group": "condition",
+      "groups": [
+        "A",
+        "B"
+      ],
+      "method": "welch",
+      "confidence": 0.95,
+      "family": "prespecified-primary"
+    }
+  ]
+}

@@ -50,3 +50,7 @@ python -B -m unittest discover -s tests
 ## BUCT phase 2 v1.1
 
 [Seven-topic refinements](phase2/v1.1/README.md): actual analysis/report evidence, upstream-dependent checkpoints, formatting-preserving slide edits, actual template placeholder binding, source quotation and rendered-region audits. Fifty-nine deterministic tests and seven synthetic complete workflows passed. New formal score gains are unconfirmed. Previous releases and the other three topics are preserved. No private traces, credentials or formal-case answers are published.
+
+## BUCT phase 2 v1.2
+
+[Ten-topic refinements](phase2/v1.2/README.md): actual analysis/report evidence, upstream-dependent checkpoints, formatting-preserving slide edits, actual template placeholder binding, source quotation and rendered-region audits. Seventy-seven deterministic tests and ten synthetic complete workflows passed. New formal score gains are unconfirmed. Previous releases are preserved. No private traces, credentials or formal-case answers are published.
